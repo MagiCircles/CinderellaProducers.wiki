@@ -8,7 +8,7 @@ Welcome to the CinderellaProducers wiki!
 - [[How can I format my description and my activities with Markdown?|Markdown]]
 - [[How can I manage multiple accounts?|Multiple accounts]]
 - [[How to recover my password, username or email?|Recover your password, username or email]]
-
+- [Can I post fanart?](https://github.com/SchoolIdolTomodachi/CinderellaProducers/wiki/Fanart-Rules)
 ### Support Cinderella Producers
 
 - [[Translate the website]]
