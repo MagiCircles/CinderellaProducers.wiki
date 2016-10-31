@@ -6,7 +6,7 @@
 - [[How can I format my description and my activities with Markdown?|Markdown]]
 - [[How can I manage multiple accounts?|Multiple accounts]]
 - [[How to recover my password, username or email?|Recover your password, username or email]]
-- [Can I post fanart?](http://cinderella.pro/help/Fanart%20Rules/)
+- [[Can I post fanart?|Fanart Rules]]
 
 ### Support Cinderella Producers
 
